@@ -1,0 +1,4 @@
+# This address moved to https://token-pet.brillianttiger.io/
+User-agent: *
+Allow: /
+Sitemap: https://token-pet.brillianttiger.io/sitemap.xml
